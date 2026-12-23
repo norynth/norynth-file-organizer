@@ -2,7 +2,7 @@
 
 **Local-first desktop file organization for Windows. No cloud. No subscriptions. Nothing leaves your machine.**
 
-> **Buy:** €49 — download now, license key by email. [Product page](https://www.norynth.com/products/ai-tools/) · [PayPal](https://www.paypal.com/ncp/payment/BGZX2W5FJL89S)
+> **Buy:** €49 — download now, license key by email. [Product page](https://www.norynth.com/products/ai-tools/)
 
 ---
 
