@@ -27,6 +27,8 @@ Ships as a single Windows `.exe`. PDFs, images, DOCX and plain text supported. R
 
 Commercial desktop software, **proprietary — Norynth**. Each copy is licensed per customer via an Ed25519 license key emailed after purchase. The source is published here for transparency and archival, not for redistribution.
 
+**Updates:** all v1.x updates — bug fixes, Windows compatibility, refinements — are free forever. Your license never expires and works offline. If a major v2 ships, existing customers get a discount.
+
 ## Building from source
 
 Requirements: Python 3.12, Windows 10/11.
