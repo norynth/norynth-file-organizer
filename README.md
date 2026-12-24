@@ -2,6 +2,8 @@
 
 **Local-first desktop file organization for Windows. No cloud. No subscriptions. Nothing leaves your machine.**
 
+![Norynth File Organizer — preview on a messy folder, with new names and destinations](https://i.imgur.com/Zu2fXvo.png)
+
 > **Buy:** €49 — download now, license key by email. [Product page](https://www.norynth.com/products/ai-tools/)
 
 ---
